@@ -159,6 +159,7 @@ Awesome-XXX 是GitHub上知名的一组项目，其主页：[Awesome 清单](htt
 * [[Level 1] Programming: Python](http://web.archive.org/web/20160122210606/http://nzacditt.org.nz/resources/programming-and-cs/level-1-programming-python) 一份资源列表(一级/入门课程) - Archived version
 * [Python as a way of thinking](http://allendowney.blogspot.com/2017/04/python-as-way-of-thinking.html) : 将python作为一种思考方式,现代编程语言（如Python）与第一代语言（如FORTRAN和C）在有质所不同，使其成为教学，学习，探索和思考的有效工具
 * [Academic Papers](papers.md): 一份学术论文列表
+* [LearnX](https://learnx.pro): AI exam prep and quiz generator that turns PDFs, lecture slides, and class notes into exam-style practice quizzes with spaced repetition and a personalized study plan (free to start).
 
 ### 参考
 
